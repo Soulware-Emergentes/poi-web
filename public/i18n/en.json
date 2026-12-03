@@ -1,0 +1,182 @@
+{
+  "welcome": {
+    "title": "Welcome to POI",
+    "description": "Sign in with your institutional account to continue.",
+    "signIn": "Sign in"
+  },
+  "signingIn": {
+    "title": "Redirecting to sign in",
+    "description": "You need to sign in with your institutional account to continue."
+  },
+  "signingOut": {
+    "title": "Signing out",
+    "description": "Ending your session. You will need to sign in again to continue."
+  },
+  "signInFailed": {
+    "message": "Sign-in could not be completed.",
+    "retry": "Try again"
+  },
+  "sessionEnded": {
+    "title": "Your session has ended",
+    "message": "For your security, sessions end after a while. Sign in again to continue where you left off.",
+    "signIn": "Sign in again"
+  },
+  "sessionEnding": {
+    "title": "Your session is about to end",
+    "message": "Time left:",
+    "keepWorking": "Keep working",
+    "signOut": "Sign out now"
+  },
+  "splash": {
+    "loading": "Loading"
+  },
+  "shell": {
+    "navigation": "Navigation",
+    "collapseNavigation": "Collapse menu",
+    "dashboard": "Dashboard",
+    "expandNavigation": "Expand menu",
+    "plans": "Plans",
+    "registerPlan": "Register a plan",
+    "openNavigation": "Open menu",
+    "closeNavigation": "Close menu"
+  },
+  "account": {
+    "language": "Language",
+    "switchLanguage": "Switch to {{language}}",
+    "signOut": "Sign out"
+  },
+  "roles": {
+    "planner": "Planner",
+    "analyst": "Analyst",
+    "admin": "Administrator"
+  },
+  "noAccess": {
+    "title": "No access to POI",
+    "message": "Your account holds no role in POI. Ask your administrator for access."
+  },
+  "dashboard": {
+    "eyebrow": "Plan progress",
+    "title": "Dashboard",
+    "plan": "Plan",
+    "loading": "Loading progress…",
+    "loadFailed": "The progress could not be loaded. Try again in a moment.",
+    "emptyTitle": "No plans yet",
+    "emptyMessage": "Progress shows here once a planner registers a plan.",
+    "overall": "Overall progress",
+    "overallDetail": "{{confirmed}} of {{target}} targeted deliveries confirmed",
+    "pending": "Pending",
+    "inReview": "In review",
+    "confirmed": "Confirmed",
+    "objectivesDone": "Objectives met",
+    "activitiesDone": "Activities complete",
+    "delivered": "Delivered",
+    "tasks": "Where the tasks stand",
+    "tasksTotal": "{{count}} tasks planned",
+    "cumulative": "Deliveries over time",
+    "cumulativeLead": "Everything delivered so far, and how much of it is confirmed",
+    "cumulativeSummary": "By {{date}}, {{delivered}} delivered and {{confirmed}} confirmed",
+    "activities": "Activities against their target",
+    "remaining": "Remaining",
+    "inReviewCount": "{{count}} in review",
+    "activityBar": "{{confirmed}} confirmed and {{inReview}} in review of {{target}} {{unit}}",
+    "noActivities": "This plan has no activities.",
+    "deliveries": "Deliveries per day",
+    "deliveriesLead": "The last {{days}} days up to the latest delivery",
+    "showTable": "Show as a table",
+    "day": "Day",
+    "deliveredCount": "Deliveries",
+    "noDeliveries": "No deliveries yet."
+  },
+  "plans": {
+    "title": "Plans",
+    "lead": "Every registered operational plan, with its objectives and the activities each is pursued through.",
+    "register": "Register a plan",
+    "loading": "Loading plans…",
+    "loadFailed": "The plans could not be loaded. Try again in a moment.",
+    "emptyTitle": "No plans yet",
+    "emptyMessage": "Plans appear here once a planner registers them.",
+    "activitiesOf": "Activities of objective {{objective}}",
+    "code": "Code",
+    "activity": "Activity",
+    "unit": "Unit",
+    "target": "Target",
+    "status": "Status",
+    "completed": "Completed",
+    "inProgress": "In progress"
+  },
+  "registerPlan": {
+    "back": "Back to plans",
+    "title": "Register a plan",
+    "lead": "Register an approved operational plan from the workbook management filled in. It is registered whole and does not change afterwards.",
+    "templateStep": "1. Fill in the template",
+    "templateHelp": "Download the template and fill it in with the approved plan.",
+    "rules": {
+      "planSheet": "The first sheet holds the plan: its code, the years it spans such as 2025-2030, its name and its description.",
+      "activitiesSheet": "The second sheet holds one row per activity, with the number of the objective it pursues.",
+      "objectives": "Write an objective's name and description on its first row; its other rows may leave them blank.",
+      "order": "Objectives are numbered from 1 without gaps, and activities keep the order of their rows. POI gives the codes from that order.",
+      "target": "Every activity needs a name, a description, a measurement unit and a target: a whole number greater than 0."
+    },
+    "downloadTemplate": "Download template",
+    "fileStep": "2. Choose the filled-in workbook",
+    "unreadable": "That file could not be read. Choose an .xlsx workbook made from the template.",
+    "problems": "The workbook has {{count}} problem(s) to fix before the plan can be registered:",
+    "preview": "3. Check the plan",
+    "previewHelp": "This is the plan as POI will register it, with the codes it will give.",
+    "register": "Register plan",
+    "registering": "Registering…",
+    "failed": "The plan could not be registered. Try again in a moment."
+  },
+  "workbook": {
+    "sheets": {
+      "plan": "Plan sheet",
+      "activities": "Activities sheet"
+    },
+    "at": "{{sheet}}, row {{row}}: {{what}}",
+    "in": "{{sheet}}: {{what}}",
+    "missingSheets": "The workbook needs two sheets: the plan first, then its activities.",
+    "planCode": "the code must be the years the plan spans, such as 2025-2030, got \"{{value}}\".",
+    "planName": "the plan needs a name.",
+    "planDescription": "the plan needs a description.",
+    "noActivities": "there are no activities.",
+    "objectiveNumber": "the objective number must be a whole number from 1, got \"{{value}}\".",
+    "objectiveName": "objective {{number}} needs a name on its first row.",
+    "objectiveDescription": "objective {{number}} needs a description on its first row.",
+    "objectiveMismatch": "objective {{number}} is named or described differently than on row {{firstRow}}.",
+    "objectiveGap": "objective {{number}} is missing: objectives are numbered from 1 without gaps.",
+    "activityName": "the activity needs a name.",
+    "activityDescription": "the activity needs a description.",
+    "measurementUnit": "the activity needs a measurement unit.",
+    "target": "the target must be a whole number greater than 0, got \"{{value}}\"."
+  },
+  "template": {
+    "fileName": "poi-plan-template",
+    "planSheet": "Plan",
+    "activitiesSheet": "Activities",
+    "code": "Code",
+    "name": "Name",
+    "description": "Description",
+    "objectiveNumber": "Objective #",
+    "objective": "Objective",
+    "objectiveDescription": "Objective description",
+    "activity": "Activity",
+    "activityDescription": "Activity description",
+    "measurementUnit": "Measurement unit",
+    "target": "Target",
+    "samplePlanName": "Institutional operational plan 2027",
+    "samplePlanDescription": "The operational plan approved for 2027.",
+    "sampleObjective1": "Improve crop yields",
+    "sampleObjective1Description": "Raise the yields of the beneficiaries' crops.",
+    "sampleActivity1": "Follow-up visits",
+    "sampleActivity1Description": "Visit beneficiaries to follow up on the inputs they received.",
+    "sampleUnit1": "Visit",
+    "sampleActivity2": "Input delivery",
+    "sampleActivity2Description": "Deliver agricultural inputs to beneficiaries.",
+    "sampleUnit2": "Kit",
+    "sampleObjective2": "Strengthen producer organisations",
+    "sampleObjective2Description": "Build the capacities of producer organisations.",
+    "sampleActivity3": "Workshops",
+    "sampleActivity3Description": "Hold workshops with producers.",
+    "sampleUnit3": "Workshop"
+  }
+}

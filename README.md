@@ -1,59 +1,43 @@
-# PoiWeb
+# poi-web
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.2.6.
+poi's web application: planners register the approved operational plans, and planners, analysts and
+administrators read them. A person signs in through poi-bff, its backend for frontend, and calls poi's
+API through it; the browser holds only the BFF's session cookie.
 
-## Development server
+| View | Who | What |
+| --- | --- | --- |
+| `/plans` | planner, analyst, admin | Every plan, whole: its objectives and their activities, with each activity's unit and target, and what is complete. |
+| `/plans/register` | planner, admin | Registers an approved plan from a workbook. The template is downloaded here; the filled-in file is read in the browser and shown as the plan poi will store, or as every problem found by row, before anything is sent. |
+| `/choose-role` | anyone holding several roles | Picks the role to act as, or switches it, signing in again as it. |
 
-To start a local development server, run:
+## The plan workbook
 
-```bash
-ng serve
-```
+An `.xlsx` with two sheets, found by position, so a translated template reads the same:
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+1. **Plan**: labels in column A, values in column B: the code (the years the plan spans, such as
+   `2025-2030`), the name and the description.
+2. **Activities**: a header row, then one row per activity: objective number, objective name,
+   objective description, activity name, activity description, measurement unit, target.
 
-## Code scaffolding
+Rows with the same objective number belong to one objective; its name and description go on its first
+row and may be left blank, or repeated unchanged, on the rest. Objectives are numbered from 1 without
+gaps, and activities keep the order of their rows: poi gives the codes in that order. Targets are whole
+numbers greater than 0.
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## Running it
 
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Staff, poi and poi-bff run first (8082, 8083, 8091). Then:
 
 ```bash
-ng build
+bun install
+bun run start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+and open `http://localhost:4201/`. `ng serve` proxies `/bff` and `/api` to poi-bff (`proxy.conf.json`),
+so the session cookie belongs to the SPA's own origin.
 
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
+## Tests
 
 ```bash
-ng test
+bun run test --watch=false
 ```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.

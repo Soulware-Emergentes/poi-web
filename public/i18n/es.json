@@ -1,0 +1,182 @@
+{
+  "welcome": {
+    "title": "Te damos la bienvenida a POI",
+    "description": "Inicia sesión con tu cuenta institucional para continuar.",
+    "signIn": "Iniciar sesión"
+  },
+  "signingIn": {
+    "title": "Redirigiendo al inicio de sesión",
+    "description": "Necesitas iniciar sesión con tu cuenta institucional para continuar."
+  },
+  "signingOut": {
+    "title": "Cerrando sesión",
+    "description": "Estamos cerrando tu sesión. Tendrás que iniciar sesión de nuevo para continuar."
+  },
+  "signInFailed": {
+    "message": "No se pudo completar el inicio de sesión.",
+    "retry": "Intentar de nuevo"
+  },
+  "sessionEnded": {
+    "title": "Tu sesión terminó",
+    "message": "Por tu seguridad, las sesiones terminan después de un tiempo. Inicia sesión de nuevo para continuar donde te quedaste.",
+    "signIn": "Iniciar sesión de nuevo"
+  },
+  "sessionEnding": {
+    "title": "Tu sesión está por terminar",
+    "message": "Tiempo restante:",
+    "keepWorking": "Seguir trabajando",
+    "signOut": "Cerrar sesión ahora"
+  },
+  "splash": {
+    "loading": "Cargando"
+  },
+  "shell": {
+    "navigation": "Navegación",
+    "collapseNavigation": "Contraer menú",
+    "dashboard": "Panel",
+    "expandNavigation": "Expandir menú",
+    "plans": "Planes",
+    "registerPlan": "Registrar un plan",
+    "openNavigation": "Abrir menú",
+    "closeNavigation": "Cerrar menú"
+  },
+  "account": {
+    "language": "Idioma",
+    "switchLanguage": "Cambiar a {{language}}",
+    "signOut": "Cerrar sesión"
+  },
+  "roles": {
+    "planner": "Planificador",
+    "analyst": "Analista",
+    "admin": "Administrador"
+  },
+  "noAccess": {
+    "title": "Sin acceso a POI",
+    "message": "Tu cuenta no tiene ningún rol en POI. Pide acceso a tu administrador."
+  },
+  "dashboard": {
+    "eyebrow": "Avance del plan",
+    "title": "Panel",
+    "plan": "Plan",
+    "loading": "Cargando el avance…",
+    "loadFailed": "No se pudo cargar el avance. Inténtalo de nuevo en un momento.",
+    "emptyTitle": "Aún no hay planes",
+    "emptyMessage": "El avance aparece aquí cuando un planificador registra un plan.",
+    "overall": "Avance general",
+    "overallDetail": "{{confirmed}} de {{target}} entregas previstas confirmadas",
+    "pending": "Pendientes",
+    "inReview": "En revisión",
+    "confirmed": "Confirmadas",
+    "objectivesDone": "Objetivos cumplidos",
+    "activitiesDone": "Actividades completas",
+    "delivered": "Entregadas",
+    "tasks": "Estado de las tareas",
+    "tasksTotal": "{{count}} tareas planificadas",
+    "cumulative": "Entregas en el tiempo",
+    "cumulativeLead": "Todo lo entregado hasta ahora, y cuánto está confirmado",
+    "cumulativeSummary": "Al {{date}}, {{delivered}} entregadas y {{confirmed}} confirmadas",
+    "activities": "Actividades frente a su meta",
+    "remaining": "Restante",
+    "inReviewCount": "{{count}} en revisión",
+    "activityBar": "{{confirmed}} confirmadas y {{inReview}} en revisión de {{target}} {{unit}}",
+    "noActivities": "Este plan no tiene actividades.",
+    "deliveries": "Entregas por día",
+    "deliveriesLead": "Los últimos {{days}} días hasta la entrega más reciente",
+    "showTable": "Ver como tabla",
+    "day": "Día",
+    "deliveredCount": "Entregas",
+    "noDeliveries": "Aún no hay entregas."
+  },
+  "plans": {
+    "title": "Planes",
+    "lead": "Todos los planes operativos registrados, con sus objetivos y las actividades con que se persigue cada uno.",
+    "register": "Registrar un plan",
+    "loading": "Cargando planes…",
+    "loadFailed": "No se pudieron cargar los planes. Inténtalo de nuevo en un momento.",
+    "emptyTitle": "Aún no hay planes",
+    "emptyMessage": "Los planes aparecen aquí cuando un planificador los registra.",
+    "activitiesOf": "Actividades del objetivo {{objective}}",
+    "code": "Código",
+    "activity": "Actividad",
+    "unit": "Unidad",
+    "target": "Meta",
+    "status": "Estado",
+    "completed": "Completado",
+    "inProgress": "En curso"
+  },
+  "registerPlan": {
+    "back": "Volver a los planes",
+    "title": "Registrar un plan",
+    "lead": "Registra un plan operativo aprobado desde el libro que llenó la gerencia. Se registra completo y no cambia después.",
+    "templateStep": "1. Llena la plantilla",
+    "templateHelp": "Descarga la plantilla y llénala con el plan aprobado.",
+    "rules": {
+      "planSheet": "La primera hoja contiene el plan: su código, los años que abarca como 2025-2030, su nombre y su descripción.",
+      "activitiesSheet": "La segunda hoja contiene una fila por actividad, con el número del objetivo que persigue.",
+      "objectives": "Escribe el nombre y la descripción de un objetivo en su primera fila; sus otras filas pueden dejarlos en blanco.",
+      "order": "Los objetivos se numeran desde 1 sin saltos, y las actividades conservan el orden de sus filas. POI asigna los códigos en ese orden.",
+      "target": "Cada actividad necesita nombre, descripción, unidad de medida y meta: un número entero mayor que 0."
+    },
+    "downloadTemplate": "Descargar plantilla",
+    "fileStep": "2. Elige el libro lleno",
+    "unreadable": "No se pudo leer ese archivo. Elige un libro .xlsx hecho a partir de la plantilla.",
+    "problems": "El libro tiene {{count}} problema(s) que corregir antes de registrar el plan:",
+    "preview": "3. Revisa el plan",
+    "previewHelp": "Así registrará POI el plan, con los códigos que le asignará.",
+    "register": "Registrar plan",
+    "registering": "Registrando…",
+    "failed": "No se pudo registrar el plan. Inténtalo de nuevo en un momento."
+  },
+  "workbook": {
+    "sheets": {
+      "plan": "Hoja del plan",
+      "activities": "Hoja de actividades"
+    },
+    "at": "{{sheet}}, fila {{row}}: {{what}}",
+    "in": "{{sheet}}: {{what}}",
+    "missingSheets": "El libro necesita dos hojas: primero el plan y luego sus actividades.",
+    "planCode": "el código debe ser los años que abarca el plan, como 2025-2030; se encontró \"{{value}}\".",
+    "planName": "el plan necesita un nombre.",
+    "planDescription": "el plan necesita una descripción.",
+    "noActivities": "no hay actividades.",
+    "objectiveNumber": "el número de objetivo debe ser un entero desde 1; se encontró \"{{value}}\".",
+    "objectiveName": "el objetivo {{number}} necesita un nombre en su primera fila.",
+    "objectiveDescription": "el objetivo {{number}} necesita una descripción en su primera fila.",
+    "objectiveMismatch": "el objetivo {{number}} tiene otro nombre o descripción que en la fila {{firstRow}}.",
+    "objectiveGap": "falta el objetivo {{number}}: los objetivos se numeran desde 1 sin saltos.",
+    "activityName": "la actividad necesita un nombre.",
+    "activityDescription": "la actividad necesita una descripción.",
+    "measurementUnit": "la actividad necesita una unidad de medida.",
+    "target": "la meta debe ser un número entero mayor que 0; se encontró \"{{value}}\"."
+  },
+  "template": {
+    "fileName": "plantilla-plan-poi",
+    "planSheet": "Plan",
+    "activitiesSheet": "Actividades",
+    "code": "Código",
+    "name": "Nombre",
+    "description": "Descripción",
+    "objectiveNumber": "N° objetivo",
+    "objective": "Objetivo",
+    "objectiveDescription": "Descripción del objetivo",
+    "activity": "Actividad",
+    "activityDescription": "Descripción de la actividad",
+    "measurementUnit": "Unidad de medida",
+    "target": "Meta",
+    "samplePlanName": "Plan Operativo Institucional 2027",
+    "samplePlanDescription": "El plan operativo aprobado para 2027.",
+    "sampleObjective1": "Mejorar el rendimiento de los cultivos",
+    "sampleObjective1Description": "Elevar el rendimiento de los cultivos de los beneficiarios.",
+    "sampleActivity1": "Visitas de seguimiento",
+    "sampleActivity1Description": "Visitar a los beneficiarios para dar seguimiento a los insumos recibidos.",
+    "sampleUnit1": "Visita",
+    "sampleActivity2": "Entrega de insumos",
+    "sampleActivity2Description": "Entregar insumos agrícolas a los beneficiarios.",
+    "sampleUnit2": "Kit",
+    "sampleObjective2": "Fortalecer las organizaciones de productores",
+    "sampleObjective2Description": "Desarrollar las capacidades de las organizaciones de productores.",
+    "sampleActivity3": "Talleres",
+    "sampleActivity3Description": "Realizar talleres con productores.",
+    "sampleUnit3": "Taller"
+  }
+}
