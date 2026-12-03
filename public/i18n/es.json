@@ -1,0 +1,54 @@
+{
+  "welcome": {
+    "title": "Te damos la bienvenida a POI",
+    "description": "Inicia sesión con tu cuenta institucional para continuar.",
+    "signIn": "Iniciar sesión"
+  },
+  "signingIn": {
+    "title": "Redirigiendo al inicio de sesión",
+    "description": "Necesitas iniciar sesión con tu cuenta institucional para continuar."
+  },
+  "signingOut": {
+    "title": "Cerrando sesión",
+    "description": "Estamos cerrando tu sesión. Tendrás que iniciar sesión de nuevo para continuar."
+  },
+  "signInFailed": {
+    "message": "No se pudo completar el inicio de sesión.",
+    "retry": "Intentar de nuevo"
+  },
+  "sessionEnded": {
+    "title": "Tu sesión terminó",
+    "message": "Por tu seguridad, las sesiones terminan después de un tiempo. Inicia sesión de nuevo para continuar donde te quedaste.",
+    "signIn": "Iniciar sesión de nuevo"
+  },
+  "sessionEnding": {
+    "title": "Tu sesión está por terminar",
+    "message": "Tiempo restante:",
+    "keepWorking": "Seguir trabajando",
+    "signOut": "Cerrar sesión ahora"
+  },
+  "splash": {
+    "loading": "Cargando"
+  },
+  "shell": {
+    "navigation": "Navegación",
+    "collapseNavigation": "Contraer menú",
+    "expandNavigation": "Expandir menú",
+    "openNavigation": "Abrir menú",
+    "closeNavigation": "Cerrar menú"
+  },
+  "account": {
+    "language": "Idioma",
+    "switchLanguage": "Cambiar a {{language}}",
+    "signOut": "Cerrar sesión"
+  },
+  "roles": {
+    "planner": "Planificador",
+    "analyst": "Analista",
+    "admin": "Administrador"
+  },
+  "noAccess": {
+    "title": "Sin acceso a POI",
+    "message": "Tu cuenta no tiene ningún rol en POI. Pide acceso a tu administrador."
+  }
+}

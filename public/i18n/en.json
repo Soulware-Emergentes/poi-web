@@ -1,0 +1,54 @@
+{
+  "welcome": {
+    "title": "Welcome to POI",
+    "description": "Sign in with your institutional account to continue.",
+    "signIn": "Sign in"
+  },
+  "signingIn": {
+    "title": "Redirecting to sign in",
+    "description": "You need to sign in with your institutional account to continue."
+  },
+  "signingOut": {
+    "title": "Signing out",
+    "description": "Ending your session. You will need to sign in again to continue."
+  },
+  "signInFailed": {
+    "message": "Sign-in could not be completed.",
+    "retry": "Try again"
+  },
+  "sessionEnded": {
+    "title": "Your session has ended",
+    "message": "For your security, sessions end after a while. Sign in again to continue where you left off.",
+    "signIn": "Sign in again"
+  },
+  "sessionEnding": {
+    "title": "Your session is about to end",
+    "message": "Time left:",
+    "keepWorking": "Keep working",
+    "signOut": "Sign out now"
+  },
+  "splash": {
+    "loading": "Loading"
+  },
+  "shell": {
+    "navigation": "Navigation",
+    "collapseNavigation": "Collapse menu",
+    "expandNavigation": "Expand menu",
+    "openNavigation": "Open menu",
+    "closeNavigation": "Close menu"
+  },
+  "account": {
+    "language": "Language",
+    "switchLanguage": "Switch to {{language}}",
+    "signOut": "Sign out"
+  },
+  "roles": {
+    "planner": "Planner",
+    "analyst": "Analyst",
+    "admin": "Administrator"
+  },
+  "noAccess": {
+    "title": "No access to POI",
+    "message": "Your account holds no role in POI. Ask your administrator for access."
+  }
+}
