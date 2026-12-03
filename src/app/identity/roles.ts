@@ -21,6 +21,8 @@ export class Roles {
   readonly eligible = computed(() => strings(this.claims()['eligible_roles']));
   /** Whether the person acts as a role poi-web serves. */
   readonly isServed = computed(() => POI_ROLES.includes(this.active() ?? ''));
+  /** A planner registers plans; an admin does anything in poi. */
+  readonly canRegisterPlans = computed(() => ['planner', 'admin'].includes(this.active() ?? ''));
 }
 
 function strings(value: unknown): string[] {
