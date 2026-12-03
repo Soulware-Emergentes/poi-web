@@ -224,6 +224,7 @@ export class Shell {
 
   /** The views the person can move between; only a planner, or an admin, registers plans. */
   protected readonly views = computed(() => [
+    { path: '/dashboard', label: 'shell.dashboard', icon: '/icons/dashboard.svg' },
     { path: '/plans', label: 'shell.plans', icon: '/icons/plans.svg' },
     ...(this.roles.canRegisterPlans()
       ? [{ path: '/plans/register', label: 'shell.registerPlan', icon: '/icons/register.svg' }]

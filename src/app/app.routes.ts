@@ -30,7 +30,11 @@ export const routes: Routes = [
     canActivate: [identityGuard({ whenSignedIn: 'pass' }), roleGuard],
     loadComponent: () => import('./shell/shell').then((m) => m.Shell),
     children: [
-      { path: '', pathMatch: 'full', redirectTo: 'plans' },
+      { path: '', pathMatch: 'full', redirectTo: 'dashboard' },
+      {
+        path: 'dashboard',
+        loadComponent: () => import('./dashboard/dashboard').then((m) => m.Dashboard),
+      },
       {
         path: 'plans',
         loadComponent: () => import('./plans/plan-tree').then((m) => m.PlanTree),
